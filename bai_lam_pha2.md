@@ -5,7 +5,7 @@
 - **Lớp:** [Điền chính xác tên lớp theo thông tin của bạn]
 - **Link repository:** [Dán link GitHub repository]
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** ChatGPT
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** [Dán link chia sẻ cuộc trò chuyện ChatGPT hỗ trợ Pha 2]
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://chatgpt.com/share/6b21ff85-1948-83ec-9bd8-b656a6d7f2fe
 
 ## 4.6. Khách rời hàng chờ
 
